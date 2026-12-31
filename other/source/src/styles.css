@@ -569,6 +569,24 @@ body {
 .plain-actions {
   margin-top: 16px;
 }
+.plain-pages {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.plain-pages a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 1px;
+}
+.plain-pages a:hover {
+  color: var(--accent);
+}
 @media (max-width: 600px) {
   .plain-head {
     gap: 14px;

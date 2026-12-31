@@ -22,6 +22,15 @@ export function PlainView({ onBack }) {
               打印 / 存成 PDF
             </button>
           </div>
+          {/* 分页版：每个板块一页，仓库根目录的 index01 ~ index05.html */}
+          <nav className="plain-pages" aria-label="分页版页面">
+            <span>分页版：</span>
+            <a href="index01.html">作品集</a>
+            <a href="index02.html">影集</a>
+            <a href="index03.html">关于我</a>
+            <a href="index04.html">简历</a>
+            <a href="index05.html">联系我</a>
+          </nav>
         </div>
       </header>
       {SECTIONS.map((s) => {
